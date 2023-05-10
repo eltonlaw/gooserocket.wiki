@@ -1,1 +1,1 @@
-Welcome to the gooserocket wiki!
+[Table of Contents](Table of Contents)
